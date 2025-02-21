@@ -1,4 +1,4 @@
-Datasets are defined by their metadata. These can be fixed values such the sample rate or number of IQ samples, or they can be ranges such as the minimum and maximum SNR, or the minimum and maximum number of signals. All of the metadata classes in this page are located in the file (`torchsig/datasets/dataset_metadata.py`).
+Datasets are defined by their metadata. These can be fixed values such the sample rate or number of IQ samples, or they can be ranges such as the minimum and maximum SNR, or the minimum and maximum number of signals. All of the metadata classes in this page are located in the file (`torchsig/datasets/dataset_metadata.py`). `DatasetMetadata` is used by (SignalMetadata)[[Signal and Signal Metadata]] to reference dataset parameters as part of the signal generation process.
 
 The class `DatasetMetadata` is the parent class which is inherited by `NarrowbandMetadata` and `WidebandMetadata`. `NarrowbandMetadata` and `WidebandMetadata` are similar, with a few differences:
 
