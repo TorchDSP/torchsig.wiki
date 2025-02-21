@@ -6,7 +6,7 @@ The class `DatasetMetadata` (`torchsig/datasets/dataset_metadata.py`) is the par
 * `WidebandMetadata`: supports multiple signals, creates signals that are both very short and very long in proportion to the time window, and creates signals that are both very narrow and very wide in proportion to the receiver bandwidth.
 
 `DatasetMetadata` contains the information about the dataset, which is then used as a reference by the signal generation code to modulate the signals in the IQ samples. The required fields include:
-* num_iq_samples_dataset`: number of IQ samples for each entry in the dataset
+* `num_iq_samples_dataset`: number of IQ samples for each entry in the dataset
 * `fft_size`L: number of bins in the FFT (for the spectrogram)
 * impairment_level`: impairment level 0 (idealized), 1 (some impairments), 2 (all impairments)
 * `num_signals_max`: maximum number of signals to create for each entry in the dataset
