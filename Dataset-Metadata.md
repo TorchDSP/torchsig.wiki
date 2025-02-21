@@ -7,7 +7,7 @@ The class `DatasetMetadata` (`torchsig/datasets/dataset_metadata.py`) is the par
 
 `DatasetMetadata` contains the information about the dataset, which is then used as a reference by the signal generation code to modulate the signals in the IQ samples. The required fields include:
 * `num_iq_samples_dataset`: number of IQ samples for each entry in the dataset
-* `fft_size`L: number of bins in the FFT (for the spectrogram)
+* `fft_size`: number of bins in the FFT (for the spectrogram)
 * `impairment_level`: impairment level 0 (idealized), 1 (some impairments), 2 (all impairments)
 * `num_signals_max`: maximum number of signals to create for each entry in the dataset
 
