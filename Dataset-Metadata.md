@@ -4,3 +4,26 @@ The class `DatasetMetadata` (`torchsig/datasets/dataset_metadata.py`) is the par
 
 * `NarrowbandMetadata`: has a maximum of 1 signal, signals occupy a larger portion of the time window, signal's bandwidths occupy a larger proportion of the receiver bandwidth, and the signals are roughly basebanded
 * `WidebandMetadata`: supports multiple signals, creates signals that are both very short and very long in proportion to the time window, and creates signals that are both very narrow and very wide in proportion to the receiver bandwidth.
+
+`DatasetMetadata` contains the information about the dataset, which is then used as a reference by the signal generation code to modulate the signals in the IQ samples. The required fields include:
+* num_iq_samples_dataset`: number of IQ samples for each entry in the dataset
+* `fft_size`L: number of bins in the FFT (for the spectrogram)
+* impairment_level`: impairment level 0 (idealized), 1 (some impairments), 2 (all impairments)
+* `num_signals_max`: maximum number of signals to create for each entry in the dataset
+
+All of the other fields have defaults, but may be overwritten:
+
+* `sample_rate`: the sample rate for the dataset
+* `num_signals_min`: minimum number of signals for each entry in the dataset
+* `num_signals_distribution`: A probability distribution for how often a certain number of signals is to be selected on the range `[num_signals_min,num_signals_max]` (ex: for min = 1 and max = 3, the vector [0.25, 0.3, 0.45] represents a 25% chance to generate 1 signal, 30% chance for 2 signals and 45% chance for 3 signals)
+* `snr_db_min`: minimum SNR in dB
+* `snr_db_max`: maximum SNR in dB
+* `signal_duration_percent_min`: minimum duration of the signal as percentage of the total number of IQ samples
+* `signal_duration_percent_max`: maximum duration of the signal as percentage of the total number of IQ samples
+* `transforms`: a list of transforms to apply to the dataset
+* `target_transforms`: a list of target transforms to apply to the dataset
+* `class_list`: a list of signals for the dataset (ex: ['2fsk', 'qpsk', 'ofdm-1024', ... ])
+* `class_distribution`: a probability distribution of a signal in `class_list` to be generated
+* `num_samples`: Total number of dataset samples
+* `dataset_type`: either `narrowband` or `wideband`
+
