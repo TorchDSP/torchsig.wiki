@@ -28,3 +28,11 @@ All of the other fields have defaults, but may be overwritten:
 * `num_samples`: Total number of dataset samples
 * `dataset_type`: either `narrowband` or `wideband`
 
+# NarrowbandDataset
+`NarrowbandDataset` inherits from `DatasetMetadata` with some slight changes:
+* uses a maximum number of signals of 1
+* the signal bandwidths are a larger proportion of the receiver bandwidth, between 12.5% to 80% of the receiver bandwidth
+* the bursts are a larger proportion of the IQ time-series, between 80% and 100% of the time-series
+
+Otherwise, all of the other parameters defined in `DatasetMetadata` can be customized.
+
