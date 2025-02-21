@@ -1,5 +1,7 @@
 Signal parameters such as center frequency, bandwidth, signal to noise ratio (SNR) and others are stored in metadata. The `SignalMetata` class in `torchsig/signals/signal_types.py`.
 
+# SignalMetadata
+
 `SignalMetadata` accepts a couple of fields:
 * `dataset_metadata`: The [[Dataset Metadata]] object. The dataset metadata contains reference parameters such as sample rate which are necessary to understand the metadata fields of the signal.
 * `center_freq`: The center frequency of the signal. Must be in the same units as the sample rate as defined in `DatasetMetadata`, and defined within `-sample_rate/2 < center_freq < sample_rate/2`.
