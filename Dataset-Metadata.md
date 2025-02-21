@@ -22,7 +22,7 @@ All of the other fields have defaults, but may be overwritten:
 * `signal_duration_percent_max`: maximum duration of the signal as percentage of the total number of IQ samples
 * `transforms`: a list of transforms to apply to the dataset
 * `target_transforms`: a list of target transforms to apply to the dataset
-* `class_list`: a list of signals for the dataset (ex: ['2fsk', 'qpsk', 'ofdm-1024', ... ])
+* `class_list`: a list of signals for the dataset (ex: `['2fsk', 'qpsk', 'ofdm-1024', ... ]`)
 * `class_distribution`: a probability distribution of a signal in `class_list` to be generated
 * `num_samples`: Total number of dataset samples
 * `dataset_type`: either `narrowband` or `wideband`
