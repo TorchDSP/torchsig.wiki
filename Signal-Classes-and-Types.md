@@ -1,4 +1,4 @@
-Signal parameters such as center frequency, bandwidth, signal to noise ratio (SNR) and others are stored in metadata. The `SignalMetata` class in `torchsig/signals/signal_types.py`.
+Signal parameters such as center frequency, bandwidth, signal to noise ratio (SNR) and others are stored in metadata. The `SignalMetadata` class in `torchsig/signals/signal_types.py`.
 
 # SignalMetadata
 
@@ -11,3 +11,6 @@ Signal parameters such as center frequency, bandwidth, signal to noise ratio (SN
 * `snr_db`: The SNR value in decibels for the signal.
 * `class_name`: The signal name to generate, ex: `'qpsk'`
 * `class_index`: The index of this signal within the dataset, used as an identifier.
+
+# Signal
+Also within `torchsig/signals/signal_types.py` is the `Signal` class which contains `SignalMetadata` and an NumPy array of `np.complex64` IQ samples.
