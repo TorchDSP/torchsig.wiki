@@ -1,6 +1,10 @@
-# v1.1.0
-- SigMF reading/writing
+# v1.2.0
 - Transforms can be applied to own custom IQ data
+
+# v1.1.0
+- Rewrite optimizations, bug fixes
+- Finish transforms
+
 
 # v1.0.0
 - Major rewrite TorchSig
