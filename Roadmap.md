@@ -5,10 +5,11 @@
 - Rewrite optimizations, bug fixes
 - Finish transforms
 
+# Past
 
-# v1.0.0
+## v1.0.0
 - Major rewrite TorchSig
 - Goal is to allow infinite datasets, on-the-fly data generation
 
-# v0.6.1
+## v0.6.1
 - Update pretrained models for Narrowband and Wideband
