@@ -1,5 +1,6 @@
 # v1.2.0
 - Transforms can be applied to own custom IQ data
+- Unify Narrowband and Wideband Code
 
 # v1.1.0
 - Rewrite optimizations, bug fixes
