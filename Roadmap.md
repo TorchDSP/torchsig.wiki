@@ -6,11 +6,11 @@
   - Wideband Energy/Signal Detection on spectrograms (YOLO)
   - Wideband Family Classification on spectrograms
 
+# Past
+
 # v1.1.0
 - Rewrite optimizations, bug fixes
 - Finish transforms
-
-# Past
 
 ## v1.0.0
 - Major rewrite TorchSig
