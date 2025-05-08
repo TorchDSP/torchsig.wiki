@@ -2,8 +2,12 @@
 - 2026
 - Realistic, complex signals
 
+# v2.1.0
+- Dec 2025
+- Optimizations/fixes for v2.0.0
+
 # v2.0.0
-- 2025
+- Aug/Sept 2025
 - Transforms can be applied to own custom IQ data
 - Major Restructuring
   - Unify Narrowband/Widdeband
