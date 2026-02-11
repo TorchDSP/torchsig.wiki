@@ -4,7 +4,7 @@ Welcome to the TorchSig wiki! Check out our [Roadmap](https://github.com/TorchDS
 
 # Resources
 - [Contribution Guide](https://github.com/TorchDSP/torchsig/wiki/Contribution-Guide)
-- [Documentation: ReadTheDocs](https://torchsig.readthedocs.io/en/latest/index.html)
+- [Documentation: ReadTheDocs](https://torchsig.readthedocs.io/latest/)
 - [Website](https://torchsig.com/)
 
 # Publications
