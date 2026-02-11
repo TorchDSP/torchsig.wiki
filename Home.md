@@ -1,6 +1,6 @@
 Welcome to the TorchSig wiki! Check out our [Roadmap](https://github.com/TorchDSP/torchsig/wiki/Roadmap) to see what we are working on.
 
-*(new)* [v1.1.0 -> v2.0.0 Migration Guide](https://github.com/TorchDSP/torchsig/wiki/v1.1.0-to-v2.0.0-Migration-Guide)
+[v1.1.0 -> v2.0.0 Migration Guide](https://github.com/TorchDSP/torchsig/wiki/v1.1.0-to-v2.0.0-Migration-Guide)
 
 # Resources
 - [Contribution Guide](https://github.com/TorchDSP/torchsig/wiki/Contribution-Guide)
