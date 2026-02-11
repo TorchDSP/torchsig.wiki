@@ -3,7 +3,7 @@
 - Realistic, complex signals
 
 # v2.1.0
-- Dec 2025
+- Restruture dataset and signal builder metadata for more flexible signal types
 - Optimizations/fixes for v2.0.0
 
 # v2.0.0
